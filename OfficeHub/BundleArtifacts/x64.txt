@@ -1,0 +1,2 @@
+MainPackage=D:\Tomorrow123\Documents\VS\repos\OfficeHub\OfficeHub\bin\x64\Debug\OfficeHub_1.0.3.0_x64_Debug.msix
+SymbolPackage=D:\Tomorrow123\Documents\VS\repos\OfficeHub\OfficeHub\obj\x64\Debug\Symbols\OfficeHub_1.0.3.0_x64_Debug.appxsym
